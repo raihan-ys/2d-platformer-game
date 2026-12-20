@@ -3,30 +3,40 @@ extends CharacterBody2D
 
 @export var hearts: Array[Node]
 
-# Variables for dash forward.
-@export var dash_speed: float = 900.0
+# For dash forward.
+@export var dash_speed: float = 1100.0
 @export var dash_duration: float = 0.2
-@export var double_tap_window: float = 0.3
+@export var double_tap_time: float = 0.3
 
 @onready var sprite_2d: AnimatedSprite2D = $Sprite2D
+@onready var jump_sound: AudioStreamPlayer = $JumpSound
+@onready var dash_sound: AudioStreamPlayer = $DashSound
+@onready var hurt_sound: AudioStreamPlayer = $HurtSound
+@onready var death_sound: AudioStreamPlayer = $DeathSound
 
 const SPEED: float = 400.0
-const JUMP_VELOCITY: int = -900.0
+const JUMP_VELOCITY: float = -900.0
 const MAX_JUMPS: int = 2
 
+# For double jump
 var jumps_left: int = MAX_JUMPS
 var lives: int = 3
 var alive: bool = true
 
-# Variables for dash forward.
+# For dash forward.
 var is_dashing: bool = false
 var dash_timer: float = 0.0
 var dash_direction: float = 0.0
-var last_tap_time: float = 0.0
-var last_tap_action: String = ""
+var last_right_press = -1.0
+var last_left_press = -1.0
+
+func jump_side(x):
+	velocity.y = JUMP_VELOCITY
+	velocity.x = x
 
 func decrease_health():
 	lives -= 1
+	hurt_sound.play()
 	
 	# Decrease heart images
 	for h in 3:
@@ -36,11 +46,56 @@ func decrease_health():
 			hearts[h].hide()
 	if (lives == 0):
 		alive = false
+		
+func start_dash(direction):
+	if is_dashing:
+		return
+	
+	is_dashing = true
+	dash_sound.play()
+	dash_direction = direction
+	dash_timer = dash_duration
 
+# Check if move input is clicked twice to dash
+func check_double_tap():
+	var current_time = Time.get_ticks_msec() / 1000.0
+	
+	if Input.is_action_just_pressed("right"):
+		if current_time - last_right_press <= double_tap_time:
+			start_dash(1)
+			
+		last_right_press = current_time
+		
+	if Input.is_action_just_pressed("left"):
+		if current_time - last_left_press <= double_tap_time:
+			start_dash(-1)
+			
+		last_left_press = current_time
+
+# Called every frame. Delta is representing the time that has passed since the previous frame
 func _physics_process(delta: float) -> void:
+	# Should the player move normally or dash. ERROR: Can the player dash on air?
+	check_double_tap()
+	if is_dashing:
+		velocity.x = dash_direction * dash_speed
+		
+		# Decrease timer as time goes on
+		dash_timer -= delta
+		if dash_timer <= 0:
+			is_dashing = false
+	else:
+		var direction := Input.get_axis("left", "right")
+		if direction:
+			velocity.x = direction * SPEED
+		else:
+			velocity.x = move_toward(velocity.x, 0, 12)
+
+		move_and_slide()
+	
 	# Check if player alive
 	if (!alive) :
 		sprite_2d.animation = "dying"
+		death_sound.play()
 		await get_tree().create_timer(2.0).timeout
 		get_tree().reload_current_scene()
 		
@@ -49,18 +104,8 @@ func _physics_process(delta: float) -> void:
 		sprite_2d.animation = "running"
 	else :
 		sprite_2d.animation = "default"
-	
-	# ERROR: HANDLE DASHING
-	# Count down the double-tap window
-	if last_tap_time > 0.0:
-		last_tap_time -= delta
-	else:
-		last_tap_action = ""
-	
-	# Check for double-tap inputs
-	
-	
-	# Add the gravity.
+		
+	# Add the gravity. ERROR: DON'T FORGET TO DISABLE DOUBLE JUMP
 	if not is_on_floor():
 		# Disable jumps if player just fell off a platform
 		if jumps_left == MAX_JUMPS:
@@ -74,24 +119,9 @@ func _physics_process(delta: float) -> void:
 	# Handle jump. 
 	if Input.is_action_just_pressed("jump") and jumps_left > 0:
 		velocity.y = JUMP_VELOCITY
+		jump_sound.play()
 		jumps_left -= 1
-
-	# Double click to dash: Check whether a second press happens within a short window
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
-	var direction := Input.get_axis("left", "right")
-	if direction:
-		velocity.x = direction * SPEED
-	else:
-		velocity.x = move_toward(velocity.x, 0, 12)
-
-	move_and_slide()
 	
 	# Flip sprite if player is facing left.
 	var isLeft = velocity.x < 0
 	sprite_2d.flip_h = isLeft
-
-# Jump to other direction
-func jump_side(x):
-	velocity.y = JUMP_VELOCITY
-	velocity.x = x

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://da5b882ulspwc" path="res://scenes/game_objects/collectible.gd" id="1_8orai"]
 [ext_resource type="Texture2D" uid="uid://cit3dc1jj2vt6" path="res://assets/game_elements/Apple.png" id="1_rd2yi"]
 [ext_resource type="Texture2D" uid="uid://bpo8o7i7h4c7c" path="res://assets/game_elements/Collected.png" id="2_6g5s5"]
+[ext_resource type="AudioStream" uid="uid://b4rcwvhge0ld5" path="res://assets/music/points.wav" id="4_wms6x"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wms6x"]
 atlas = ExtResource("2_6g5s5")
@@ -196,5 +197,9 @@ frame_progress = 0.30384576
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=914464947]
 position = Vector2(110, 69)
 shape = SubResource("CircleShape2D_7mycd")
+
+[node name="CollectedSound" type="AudioStreamPlayer" parent="." unique_id=1720968417]
+stream = ExtResource("4_wms6x")
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

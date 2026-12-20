@@ -4,6 +4,7 @@ extends Area2D
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var game_manager: Node = %GameManager
 @onready var player: Node = $"../../SceneObjects/Player"
+@onready var death_sound: AudioStreamPlayer = $DeathSound
 
 const SPEED = 100.0 # Pig's speed
 var direction = -1.0 # Pig's starting direction
@@ -30,6 +31,7 @@ func _on_body_entered(body: Node2D) -> void:
 		if (y_delta > 0 && body.velocity.y > 0):
 			# Remove enemy and add point
 			animated_sprite_2d.animation = "dying"
+			death_sound.play()
 			await get_tree().create_timer(0.3).timeout
 			queue_free()
 			game_manager.add_point()

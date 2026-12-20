@@ -1,6 +1,6 @@
-[gd_scene load_steps=2 format=3 uid="uid://beievqrauhr3r"]
+[gd_scene format=3 uid="uid://beievqrauhr3r"]
 
-[ext_resource type="AudioStream" uid="uid://lljqib4yc8tw" path="res://assets/music/akira.mp3" id="1_0rulj"]
+[ext_resource type="AudioStream" uid="uid://lljqib4yc8tw" path="res://assets/music/background_music.mp3" id="1_0rulj"]
 
 [node name="Node" type="Node"]
 

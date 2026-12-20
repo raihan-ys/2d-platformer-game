@@ -19,6 +19,10 @@ run/main_scene="uid://b16gjgmpeke8e"
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="uid://c0iwuuuoigrjn"
 
+[audio]
+
+buses/default_bus_layout="uid://vbaow3l3ysm4"
+
 [autoload]
 
 BackgroundMusic="*res://scenes/background_music.tscn"

@@ -5,6 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://i4y60vvditxl" path="res://assets/characters/Player Idle (32x32).png" id="2_e6tc2"]
 [ext_resource type="Texture2D" uid="uid://r1tnq6wrn3qh" path="res://assets/characters/Player Hit (32x32).png" id="3_3ngmh"]
 [ext_resource type="Texture2D" uid="uid://0lpdhr4j7n30" path="res://assets/characters/Player Run (32x32).png" id="4_k0aba"]
+[ext_resource type="AudioStream" uid="uid://nr84k1sngmet" path="res://assets/music/jump.wav" id="6_1kulv"]
+[ext_resource type="AudioStream" uid="uid://toi1u63lbu7s" path="res://assets/music/dash.wav" id="7_oprjt"]
+[ext_resource type="AudioStream" uid="uid://jfelpw5ti347" path="res://assets/music/player_hurt.wav" id="8_pnyev"]
+[ext_resource type="AudioStream" uid="uid://vcsxnbw1jdiq" path="res://assets/music/player_explode.wav" id="9_h21u6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ogw1n"]
 atlas = ExtResource("2_e6tc2")
@@ -261,3 +265,23 @@ autoplay = "default"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1655553110]
 position = Vector2(24.666668, 23.833334)
 shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="JumpSound" type="AudioStreamPlayer" parent="." unique_id=109990997]
+stream = ExtResource("6_1kulv")
+volume_db = -7.0
+bus = &"SFX"
+
+[node name="DashSound" type="AudioStreamPlayer" parent="." unique_id=2086796748]
+stream = ExtResource("7_oprjt")
+volume_db = 7.0
+bus = &"SFX"
+
+[node name="HurtSound" type="AudioStreamPlayer" parent="." unique_id=424089385]
+stream = ExtResource("8_pnyev")
+volume_db = -7.0
+bus = &"SFX"
+
+[node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=1396875652]
+stream = ExtResource("9_h21u6")
+volume_db = -7.0
+bus = &"SFX"

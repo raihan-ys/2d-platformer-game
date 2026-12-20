@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://d3wivhlqqq85o" path="res://assets/characters/Bird Flying (32x32).png" id="1_48cs1"]
 [ext_resource type="Script" uid="uid://cb2s51tlemi12" path="res://scenes/game_objects/bird.gd" id="1_q54km"]
 [ext_resource type="Texture2D" uid="uid://1n5nf7ubqqcu" path="res://assets/characters/Bird Hit (32x32).png" id="3_p45gx"]
+[ext_resource type="AudioStream" uid="uid://cqw3tengagnv1" path="res://assets/music/enemy_explode.wav" id="4_wukqb"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_3po83"]
 atlas = ExtResource("1_48cs1")
@@ -139,5 +140,10 @@ shape = SubResource("CircleShape2D_nfihu")
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1286032107]
 position = Vector2(-33, 1.75)
 shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=1778028215]
+stream = ExtResource("4_wukqb")
+volume_db = -7.0
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
