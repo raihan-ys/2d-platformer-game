@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cqw3tengagnv1"
-path="res://.godot/imported/enemy_explode.wav-f2ccffb9b67783113a2c48e30224a8af.sample"
+path="res://.godot/imported/enemy_death.wav-15aefec5a322e4bf70e6be1ec82659cc.sample"
 
 [deps]
 
-source_file="res://assets/music/enemy_explode.wav"
-dest_files=["res://.godot/imported/enemy_explode.wav-f2ccffb9b67783113a2c48e30224a8af.sample"]
+source_file="res://assets/sounds/enemy_death.wav"
+dest_files=["res://.godot/imported/enemy_death.wav-15aefec5a322e4bf70e6be1ec82659cc.sample"]
 
 [params]
 

@@ -1,10 +1,9 @@
 extends Area2D
 
-
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var game_manager: Node = %GameManager
 @onready var player: Node = $"../../SceneObjects/Player"
-@onready var death_sound: AudioStreamPlayer = $DeathSound
+@onready var death_sound: AudioStreamPlayer = $AudioStreamPlayer
 
 const SPEED = 100.0 # Pig's speed
 var direction = -1.0 # Pig's starting direction
@@ -13,12 +12,10 @@ var direction = -1.0 # Pig's starting direction
 func _process(delta: float) -> void:
 	position.x += direction * SPEED * delta
 
-
 # Flip moving direction
 func _on_timer_timeout() -> void:
 	direction *= -1
 	animated_sprite_2d.flip_h = !animated_sprite_2d.flip_h
-
 
 # If colliding with player
 func _on_body_entered(body: Node2D) -> void:

@@ -1,6 +1,5 @@
 extends CharacterBody2D
 
-
 @export var hearts: Array[Node]
 
 # For dash forward.
@@ -56,7 +55,7 @@ func start_dash(direction):
 	dash_direction = direction
 	dash_timer = dash_duration
 
-# Check if move input is clicked twice to dash
+# Check if right or left input is clicked twice to dash
 func check_double_tap():
 	var current_time = Time.get_ticks_msec() / 1000.0
 	
@@ -74,7 +73,7 @@ func check_double_tap():
 
 # Called every frame. Delta is representing the time that has passed since the previous frame
 func _physics_process(delta: float) -> void:
-	# Should the player move normally or dash. ERROR: Can the player dash on air?
+	# Should the player move normally or dash.
 	check_double_tap()
 	if is_dashing:
 		velocity.x = dash_direction * dash_speed
@@ -89,7 +88,6 @@ func _physics_process(delta: float) -> void:
 			velocity.x = direction * SPEED
 		else:
 			velocity.x = move_toward(velocity.x, 0, 12)
-
 		move_and_slide()
 	
 	# Check if player alive

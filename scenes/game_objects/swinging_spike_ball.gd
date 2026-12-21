@@ -1,6 +1,5 @@
 extends Area2D
 
-
 @export var swing_angle: float = 50.0 # Maximum swinging angle
 @export var swing_speed: float = 3.0 # Swinging speed
 
