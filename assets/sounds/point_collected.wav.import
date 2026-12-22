@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://b4rcwvhge0ld5"
-path="res://.godot/imported/points.wav-0cbdf31ff79202e2c96845ecdc9c6af2.sample"
+path="res://.godot/imported/point_collected.wav-3a191221a6d83e22c7d94a8541416eb7.sample"
 
 [deps]
 
-source_file="res://assets/sounds/points.wav"
-dest_files=["res://.godot/imported/points.wav-0cbdf31ff79202e2c96845ecdc9c6af2.sample"]
+source_file="res://assets/sounds/point_collected.wav"
+dest_files=["res://.godot/imported/point_collected.wav-3a191221a6d83e22c7d94a8541416eb7.sample"]
 
 [params]
 

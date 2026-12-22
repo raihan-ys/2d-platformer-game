@@ -403,11 +403,11 @@ position = Vector2(719, -290)
 [node name="PausePanel" type="Node" parent="." unique_id=1885830653]
 
 [node name="Pause" type="CanvasLayer" parent="PausePanel" unique_id=1154554270]
-visible = false
 script = ExtResource("12_nfihu")
 
 [node name="PausePanel" type="Panel" parent="PausePanel/Pause" unique_id=1328726226]
 unique_name_in_owner = true
+visible = false
 self_modulate = Color(1, 1, 1, 0.47058824)
 offset_left = -4.0
 offset_top = -4.0

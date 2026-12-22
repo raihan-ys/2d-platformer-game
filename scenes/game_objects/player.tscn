@@ -249,7 +249,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
 size = Vector2(25.333336, 30.333336)
 
-[node name="MainCharacter" type="CharacterBody2D" unique_id=461984618]
+[node name="Player" type="CharacterBody2D" unique_id=461984618]
 texture_filter = 1
 scale = Vector2(3, 3)
 script = ExtResource("1_ig48j")
@@ -273,15 +273,15 @@ bus = &"SFX"
 
 [node name="DashSound" type="AudioStreamPlayer" parent="." unique_id=2086796748]
 stream = ExtResource("7_oprjt")
-volume_db = 7.0
+volume_db = 1.0
 bus = &"SFX"
 
 [node name="HurtSound" type="AudioStreamPlayer" parent="." unique_id=424089385]
 stream = ExtResource("8_pnyev")
-volume_db = -7.0
+volume_db = 1.0
 bus = &"SFX"
 
 [node name="DeathSound" type="AudioStreamPlayer" parent="." unique_id=1396875652]
 stream = ExtResource("9_h21u6")
-volume_db = -7.0
+volume_db = 3.0
 bus = &"SFX"

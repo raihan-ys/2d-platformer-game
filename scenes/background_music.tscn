@@ -2,9 +2,9 @@
 
 [ext_resource type="AudioStream" uid="uid://lljqib4yc8tw" path="res://assets/sounds/background_music.mp3" id="1_0rulj"]
 
-[node name="Node" type="Node"]
+[node name="Node" type="Node" unique_id=991640345]
 
-[node name="BackgroundMusic" type="AudioStreamPlayer" parent="."]
+[node name="BackgroundMusic" type="AudioStreamPlayer" parent="." unique_id=728456907]
 stream = ExtResource("1_0rulj")
-volume_db = 24.0
+volume_db = 20.0
 autoplay = true

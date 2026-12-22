@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://da5b882ulspwc" path="res://scenes/game_objects/collectible.gd" id="1_8orai"]
 [ext_resource type="Texture2D" uid="uid://cit3dc1jj2vt6" path="res://assets/game_elements/Apple.png" id="1_rd2yi"]
 [ext_resource type="Texture2D" uid="uid://bpo8o7i7h4c7c" path="res://assets/game_elements/Collected.png" id="2_6g5s5"]
-[ext_resource type="AudioStream" uid="uid://b4rcwvhge0ld5" path="res://assets/sounds/points.wav" id="4_wms6x"]
+[ext_resource type="AudioStream" uid="uid://b4rcwvhge0ld5" path="res://assets/sounds/point_collected.wav" id="4_wms6x"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wms6x"]
 atlas = ExtResource("2_6g5s5")

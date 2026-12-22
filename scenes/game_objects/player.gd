@@ -23,6 +23,7 @@ var lives: int = 3
 var alive: bool = true
 
 # For dash forward.
+var dash_enabled: bool = false
 var is_dashing: bool = false
 var dash_timer: float = 0.0
 var dash_direction: float = 0.0
@@ -57,6 +58,8 @@ func start_dash(direction):
 
 # Check if right or left input is clicked twice to dash
 func check_double_tap():
+	if !dash_enabled:
+		return
 	var current_time = Time.get_ticks_msec() / 1000.0
 	
 	if Input.is_action_just_pressed("right"):
@@ -74,7 +77,6 @@ func check_double_tap():
 # Called every frame. Delta is representing the time that has passed since the previous frame
 func _physics_process(delta: float) -> void:
 	# Should the player move normally or dash.
-	check_double_tap()
 	if is_dashing:
 		velocity.x = dash_direction * dash_speed
 		
