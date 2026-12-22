@@ -1,6 +1,6 @@
 extends Node
 
-@onready var click_sound: AudioStreamPlayer = $AudioStreamPlayer
+@onready var click_sound: AudioStreamPlayer = $ClickSound
 
 func _on_level_1_pressed() -> void:
 	click_sound.play()

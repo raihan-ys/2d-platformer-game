@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://b72fagp8bh7k5"]
+
+[ext_resource type="Script" uid="uid://clbaj144ur12g" path="res://scenes/levels/pause.gd" id="1_g6711"]
+[ext_resource type="FontFile" uid="uid://dfypm6v7ubpl6" path="res://assets/fonts/PlaypenSans-Regular.ttf" id="2_vtho0"]
+[ext_resource type="AudioStream" uid="uid://yk5tigrut6rk" path="res://assets/sounds/button_click.wav" id="3_vtho0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3pksg"]
+bg_color = Color(0.7254902, 0.13725491, 0.09803922, 1)
+
+[node name="PausePanel" type="Node2D" unique_id=1553865906]
+
+[node name="Pause" type="CanvasLayer" parent="." unique_id=2045502749]
+script = ExtResource("1_g6711")
+
+[node name="PausePanel" type="Panel" parent="Pause" unique_id=1930580479]
+unique_name_in_owner = true
+visible = false
+self_modulate = Color(1, 1, 1, 0.47058824)
+offset_left = -4.0
+offset_top = -4.0
+offset_right = 1154.0
+offset_bottom = 650.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_3pksg")
+
+[node name="Label" type="Label" parent="Pause/PausePanel" unique_id=1397179646]
+texture_filter = 1
+layout_mode = 0
+offset_right = 1158.0
+offset_bottom = 147.0
+theme_override_fonts/font = ExtResource("2_vtho0")
+theme_override_font_sizes/font_size = 60
+text = "GAME PAUSED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Pause/PausePanel" unique_id=1356890000]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 40
+
+[node name="Resume" type="Button" parent="Pause/PausePanel/VBoxContainer" unique_id=476781982]
+process_mode = 3
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_vtho0")
+theme_override_font_sizes/font_size = 30
+text = "RESUME"
+
+[node name="Back" type="Button" parent="Pause/PausePanel/VBoxContainer" unique_id=1922787624]
+process_mode = 3
+texture_filter = 1
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_vtho0")
+theme_override_font_sizes/font_size = 30
+text = "BACK TO MENU
+"
+
+[node name="ClickSound" type="AudioStreamPlayer" parent="Pause" unique_id=1951599378]
+stream = ExtResource("3_vtho0")
+volume_db = 1.0
+bus = &"SFX"
+
+[connection signal="pressed" from="Pause/PausePanel/VBoxContainer/Resume" to="Pause" method="_on_resume_pressed"]
+[connection signal="pressed" from="Pause/PausePanel/VBoxContainer/Back" to="Pause" method="_on_back_pressed"]

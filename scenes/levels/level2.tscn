@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://dsnkd0k8q8usn" path="res://assets/game_elements/Heart.png" id="11_76toy"]
 [ext_resource type="FontFile" uid="uid://dfypm6v7ubpl6" path="res://assets/fonts/PlaypenSans-Regular.ttf" id="12_hgky1"]
 [ext_resource type="PackedScene" uid="uid://br76245etusar" path="res://scenes/game_objects/bird.tscn" id="13_b4tpv"]
-[ext_resource type="Script" uid="uid://clbaj144ur12g" path="res://scenes/levels/pause.gd" id="13_hgky1"]
+[ext_resource type="PackedScene" uid="uid://b72fagp8bh7k5" path="res://scenes/game_objects/pause_panel.tscn" id="13_hgky1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
 texture = ExtResource("2_qulpo")
@@ -225,9 +225,6 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_1bvp3")
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_bo4dx"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c7nsj"]
-bg_color = Color(0.7254902, 0.13725491, 0.09803922, 1)
 
 [node name="Level2" type="Node" unique_id=1705300214]
 
@@ -462,64 +459,8 @@ script = ExtResource("11_8g4ke")
 position = Vector2(-95.5, -35.5)
 shape = SubResource("WorldBoundaryShape2D_bo4dx")
 
-[node name="PausePanel" type="Node" parent="." unique_id=100372038]
-
-[node name="Pause" type="CanvasLayer" parent="PausePanel" unique_id=1240264463]
-script = ExtResource("13_hgky1")
-
-[node name="PausePanel" type="Panel" parent="PausePanel/Pause" unique_id=1075580378]
-unique_name_in_owner = true
-visible = false
-self_modulate = Color(1, 1, 1, 0.47058824)
-offset_left = -4.0
-offset_top = -5.0
-offset_right = 1156.0
-offset_bottom = 654.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_c7nsj")
-
-[node name="Label" type="Label" parent="PausePanel/Pause/PausePanel" unique_id=988589775]
-layout_mode = 0
-offset_left = 1.0
-offset_right = 1159.0
-offset_bottom = 147.0
-theme_override_fonts/font = ExtResource("12_hgky1")
-theme_override_font_sizes/font_size = 60
-text = "GAME PAUSED"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="VBoxContainer" type="VBoxContainer" parent="PausePanel/Pause/PausePanel" unique_id=1837696742]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 40
-
-[node name="Resume" type="Button" parent="PausePanel/Pause/PausePanel/VBoxContainer" unique_id=1222434183]
-process_mode = 3
-layout_mode = 2
-theme_override_fonts/font = ExtResource("12_hgky1")
-theme_override_font_sizes/font_size = 30
-text = "RESUME"
-
-[node name="Back" type="Button" parent="PausePanel/Pause/PausePanel/VBoxContainer" unique_id=1551032964]
-process_mode = 3
-layout_mode = 2
-theme_override_fonts/font = ExtResource("12_hgky1")
-theme_override_font_sizes/font_size = 30
-text = "BACK TO MENU
-"
+[node name="PausePanel" parent="." unique_id=1553865906 instance=ExtResource("13_hgky1")]
 
 [connection signal="timeout" from="Birds/Bird/Timer" to="Birds/Bird" method="_on_timer_timeout"]
 [connection signal="timeout" from="Birds/Bird2/Timer" to="Birds/Bird2" method="_on_timer_timeout"]
 [connection signal="body_entered" from="FallArea" to="FallArea" method="_on_body_entered"]
-[connection signal="pressed" from="PausePanel/Pause/PausePanel/VBoxContainer/Resume" to="PausePanel/Pause" method="_on_resume_pressed"]
-[connection signal="pressed" from="PausePanel/Pause/PausePanel/VBoxContainer/Back" to="PausePanel/Pause" method="_on_back_pressed"]

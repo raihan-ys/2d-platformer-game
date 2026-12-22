@@ -11,7 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://dsnkd0k8q8usn" path="res://assets/game_elements/Heart.png" id="10_d3jkd"]
 [ext_resource type="PackedScene" uid="uid://br76245etusar" path="res://scenes/game_objects/bird.tscn" id="10_nfihu"]
 [ext_resource type="FontFile" uid="uid://dfypm6v7ubpl6" path="res://assets/fonts/PlaypenSans-Regular.ttf" id="11_nfihu"]
-[ext_resource type="Script" uid="uid://clbaj144ur12g" path="res://scenes/levels/pause.gd" id="12_nfihu"]
+[ext_resource type="PackedScene" uid="uid://b72fagp8bh7k5" path="res://scenes/game_objects/pause_panel.tscn" id="12_nfihu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
 texture = ExtResource("2_h2yge")
@@ -183,9 +183,6 @@ texture = ExtResource("2_h2yge")
 [sub_resource type="TileSet" id="TileSet_lquwl"]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_1bvp3")
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nkeig"]
-bg_color = Color(0.7254902, 0.13725491, 0.09803922, 1)
 
 [node name="Level1" type="Node" unique_id=1991379836]
 
@@ -400,65 +397,7 @@ position = Vector2(357, -98)
 [node name="Duck3" parent="Ducks" unique_id=1554717156 instance=ExtResource("7_d3jkd")]
 position = Vector2(719, -290)
 
-[node name="PausePanel" type="Node" parent="." unique_id=1885830653]
-
-[node name="Pause" type="CanvasLayer" parent="PausePanel" unique_id=1154554270]
-script = ExtResource("12_nfihu")
-
-[node name="PausePanel" type="Panel" parent="PausePanel/Pause" unique_id=1328726226]
-unique_name_in_owner = true
-visible = false
-self_modulate = Color(1, 1, 1, 0.47058824)
-offset_left = -4.0
-offset_top = -4.0
-offset_right = 1154.0
-offset_bottom = 650.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_nkeig")
-
-[node name="Label" type="Label" parent="PausePanel/Pause/PausePanel" unique_id=971337268]
-texture_filter = 1
-layout_mode = 0
-offset_right = 1158.0
-offset_bottom = 147.0
-theme_override_fonts/font = ExtResource("11_nfihu")
-theme_override_font_sizes/font_size = 60
-text = "GAME PAUSED"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="VBoxContainer" type="VBoxContainer" parent="PausePanel/Pause/PausePanel" unique_id=35917309]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 40
-
-[node name="Resume" type="Button" parent="PausePanel/Pause/PausePanel/VBoxContainer" unique_id=2064025859]
-process_mode = 3
-texture_filter = 1
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_nfihu")
-theme_override_font_sizes/font_size = 30
-text = "RESUME"
-
-[node name="Back" type="Button" parent="PausePanel/Pause/PausePanel/VBoxContainer" unique_id=289462698]
-process_mode = 3
-texture_filter = 1
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_nfihu")
-theme_override_font_sizes/font_size = 30
-text = "BACK TO MENU
-"
+[node name="PausePanel" parent="." unique_id=1553865906 instance=ExtResource("12_nfihu")]
 
 [connection signal="timeout" from="Birds/Bird/Timer" to="Birds/Bird" method="_on_timer_timeout"]
 [connection signal="timeout" from="Birds/Bird2/Timer" to="Birds/Bird2" method="_on_timer_timeout"]
-[connection signal="pressed" from="PausePanel/Pause/PausePanel/VBoxContainer/Resume" to="PausePanel/Pause" method="_on_resume_pressed"]
-[connection signal="pressed" from="PausePanel/Pause/PausePanel/VBoxContainer/Back" to="PausePanel/Pause" method="_on_back_pressed"]

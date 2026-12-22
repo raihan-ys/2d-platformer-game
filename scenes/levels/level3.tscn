@@ -10,10 +10,10 @@
 [ext_resource type="Script" uid="uid://daojo7uhy2r4m" path="res://scenes/game_objects/game_manager.gd" id="6_frjko"]
 [ext_resource type="Texture2D" uid="uid://dsnkd0k8q8usn" path="res://assets/game_elements/Heart.png" id="7_72x3h"]
 [ext_resource type="PackedScene" uid="uid://btaxbnvjeb5xh" path="res://scenes/game_objects/pig.tscn" id="7_f7rt6"]
-[ext_resource type="Script" uid="uid://clbaj144ur12g" path="res://scenes/levels/pause.gd" id="8_7eb4w"]
 [ext_resource type="FontFile" uid="uid://dfypm6v7ubpl6" path="res://assets/fonts/PlaypenSans-Regular.ttf" id="9_hadiw"]
 [ext_resource type="Script" uid="uid://baaejn5brmhh6" path="res://scenes/game_objects/fall_area.gd" id="10_hadiw"]
 [ext_resource type="PackedScene" uid="uid://dacs41furh1qn" path="res://scenes/game_objects/swinging_spike_ball.tscn" id="12_wb0vq"]
+[ext_resource type="PackedScene" uid="uid://b72fagp8bh7k5" path="res://scenes/game_objects/pause_panel.tscn" id="14_522sc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sru4k"]
 texture = ExtResource("2_s1j21")
@@ -194,9 +194,6 @@ physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_sru4k")
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_72x3h"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_72x3h"]
-bg_color = Color(0.7254902, 0.13725491, 0.09803922, 1)
 
 [node name="Level3" type="Node" unique_id=168161432]
 metadata/_edit_horizontal_guides_ = [-729.0]
@@ -522,66 +519,8 @@ script = ExtResource("10_hadiw")
 position = Vector2(-95.5, -35.5)
 shape = SubResource("WorldBoundaryShape2D_72x3h")
 
-[node name="PausePanel" type="Node" parent="." unique_id=1905751817]
-
-[node name="Pause" type="CanvasLayer" parent="PausePanel" unique_id=609844218]
-script = ExtResource("8_7eb4w")
-
-[node name="PausePanel" type="Panel" parent="PausePanel/Pause" unique_id=293954382]
-unique_name_in_owner = true
-visible = false
-self_modulate = Color(1, 1, 1, 0.47058824)
-offset_left = -3.0
-offset_top = -2.0
-offset_right = 1154.0
-offset_bottom = 651.0
-theme_override_styles/panel = SubResource("StyleBoxFlat_72x3h")
-
-[node name="Label" type="Label" parent="PausePanel/Pause/PausePanel" unique_id=571900716]
-texture_filter = 1
-layout_mode = 0
-offset_right = 1157.0
-offset_bottom = 147.0
-theme_override_fonts/font = ExtResource("9_hadiw")
-theme_override_font_sizes/font_size = 60
-text = "GAME PAUSED"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="VBoxContainer" type="VBoxContainer" parent="PausePanel/Pause/PausePanel" unique_id=626078306]
-layout_mode = 1
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -20.0
-offset_right = 20.0
-offset_bottom = 20.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 40
-
-[node name="Resume" type="Button" parent="PausePanel/Pause/PausePanel/VBoxContainer" unique_id=746505266]
-process_mode = 3
-texture_filter = 1
-layout_mode = 2
-theme_override_fonts/font = ExtResource("9_hadiw")
-theme_override_font_sizes/font_size = 30
-text = "RESUME"
-
-[node name="Back" type="Button" parent="PausePanel/Pause/PausePanel/VBoxContainer" unique_id=426946388]
-process_mode = 3
-texture_filter = 1
-layout_mode = 2
-theme_override_fonts/font = ExtResource("9_hadiw")
-theme_override_font_sizes/font_size = 30
-text = "BACK TO MENU
-"
+[node name="PausePanel" parent="." unique_id=1553865906 instance=ExtResource("14_522sc")]
 
 [connection signal="timeout" from="Pigs/pig/Timer" to="Pigs/pig" method="_on_timer_timeout"]
 [connection signal="timeout" from="Pigs/pig2/Timer" to="Pigs/pig2" method="_on_timer_timeout"]
 [connection signal="body_entered" from="FallArea" to="FallArea" method="_on_body_entered"]
-[connection signal="pressed" from="PausePanel/Pause/PausePanel/VBoxContainer/Resume" to="PausePanel/Pause" method="_on_resume_pressed"]
-[connection signal="pressed" from="PausePanel/Pause/PausePanel/VBoxContainer/Back" to="PausePanel/Pause" method="_on_back_pressed"]

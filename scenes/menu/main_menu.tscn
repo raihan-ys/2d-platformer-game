@@ -295,7 +295,7 @@ layer_0/tile_data = PackedInt32Array(851968, 1114112, 1, 851969, 1179648, 1, 851
 [node name="Player" parent="." unique_id=192613662 instance=ExtResource("4_wu84c")]
 position = Vector2(-18, 507.00003)
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1774578195]
+[node name="ClickSound" type="AudioStreamPlayer" parent="." unique_id=1774578195]
 stream = ExtResource("8_qgo02")
 volume_db = 1.0
 
