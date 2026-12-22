@@ -15,10 +15,10 @@ extends CharacterBody2D
 
 const SPEED: float = 400.0
 const JUMP_VELOCITY: float = -900.0
-const MAX_JUMPS: int = 2
 
 # For double jump
-var jumps_left: int = MAX_JUMPS
+var max_jumps: int = 1
+var jumps_left: int = max_jumps
 var lives: int = 3
 var alive: bool = true
 
@@ -106,13 +106,13 @@ func _physics_process(delta: float) -> void:
 	# Add the gravity. ERROR: DON'T FORGET TO DISABLE DOUBLE JUMP
 	if not is_on_floor():
 		# Disable jumps if player just fell off a platform
-		if jumps_left == MAX_JUMPS:
+		if jumps_left == max_jumps:
 			jumps_left -= 2
 		velocity += get_gravity() * delta
 		sprite_2d.animation = "jumping"
 	else:
 		# Reset jumps when grounded
-		jumps_left = MAX_JUMPS
+		jumps_left = max_jumps
 
 	# Handle jump. 
 	if Input.is_action_just_pressed("jump") and jumps_left > 0:
