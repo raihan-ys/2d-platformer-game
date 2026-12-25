@@ -1,7 +1,7 @@
 extends Area2D
 
 @onready var game_manager: Node = %GameManager
-@onready var player: Node = $"../../SceneObjects/Player"
+@onready var player: Node = $"../../../Player"
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var death_sound: AudioStreamPlayer = $AudioStreamPlayer
 

@@ -3,7 +3,7 @@ extends Area2D
 @export var swing_angle: float = 50.0 # Maximum swinging angle
 @export var swing_speed: float = 3.0 # Swinging speed
 
-@onready var player = $"../../SceneObjects/Player"
+@onready var player = $"../../../Player"
 @onready var swing_pivot: Node2D = $".."
 
 var time_passed: float = 0.0

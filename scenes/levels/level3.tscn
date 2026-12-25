@@ -283,6 +283,186 @@ position = Vector2(1786, 151)
 position = Vector2(2298, 370)
 target_level = ExtResource("6_522sc")
 
+[node name="Hazards" type="Node" parent="SceneObjects" unique_id=1643082480]
+
+[node name="SwingingSpikeBall" parent="SceneObjects/Hazards" unique_id=1312668354 instance=ExtResource("12_wb0vq")]
+position = Vector2(336, -479)
+scale = Vector2(3.5, 3.5)
+
+[node name="Spikes" type="Node" parent="SceneObjects/Hazards" unique_id=1678680735]
+
+[node name="Spike" parent="SceneObjects/Hazards/Spikes" unique_id=1564171287 instance=ExtResource("4_t275y")]
+position = Vector2(1321, 264)
+rotation = 1.5707964
+scale = Vector2(3, 7)
+
+[node name="Spike2" parent="SceneObjects/Hazards/Spikes" unique_id=1193757335 instance=ExtResource("4_t275y")]
+position = Vector2(1321, 311)
+rotation = 1.5707964
+scale = Vector2(3, 7)
+
+[node name="Spike3" parent="SceneObjects/Hazards/Spikes" unique_id=1927225483 instance=ExtResource("4_t275y")]
+position = Vector2(499, 530)
+rotation = -1.5707964
+scale = Vector2(3, 12)
+
+[node name="Spike8" parent="SceneObjects/Hazards/Spikes" unique_id=443986692 instance=ExtResource("4_t275y")]
+position = Vector2(1444, 127.000015)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike9" parent="SceneObjects/Hazards/Spikes" unique_id=692130602 instance=ExtResource("4_t275y")]
+position = Vector2(1444, 80.00001)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike10" parent="SceneObjects/Hazards/Spikes" unique_id=1037719705 instance=ExtResource("4_t275y")]
+position = Vector2(1444, 33)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike11" parent="SceneObjects/Hazards/Spikes" unique_id=1228890783 instance=ExtResource("4_t275y")]
+position = Vector2(1444, -14.000002)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike12" parent="SceneObjects/Hazards/Spikes" unique_id=1209398538 instance=ExtResource("4_t275y")]
+position = Vector2(1684, 223)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike13" parent="SceneObjects/Hazards/Spikes" unique_id=1381114981 instance=ExtResource("4_t275y")]
+position = Vector2(1684.0001, 176)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike14" parent="SceneObjects/Hazards/Spikes" unique_id=58651044 instance=ExtResource("4_t275y")]
+position = Vector2(1684.0001, 129)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike15" parent="SceneObjects/Hazards/Spikes" unique_id=125013880 instance=ExtResource("4_t275y")]
+position = Vector2(1684.0001, 81.999985)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike16" parent="SceneObjects/Hazards/Spikes" unique_id=1433526084 instance=ExtResource("4_t275y")]
+position = Vector2(1684, 270)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike17" parent="SceneObjects/Hazards/Spikes" unique_id=1463945242 instance=ExtResource("4_t275y")]
+position = Vector2(1684.0001, 317)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike18" parent="SceneObjects/Hazards/Spikes" unique_id=1746291291 instance=ExtResource("4_t275y")]
+position = Vector2(1684.0001, 364.00003)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike19" parent="SceneObjects/Hazards/Spikes" unique_id=585832588 instance=ExtResource("4_t275y")]
+position = Vector2(1444, 174)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike20" parent="SceneObjects/Hazards/Spikes" unique_id=1725157071 instance=ExtResource("4_t275y")]
+position = Vector2(1444, 174)
+rotation = -1.5707964
+scale = Vector2(3, 6.5)
+
+[node name="Spike21" parent="SceneObjects/Hazards/Spikes" unique_id=197484002 instance=ExtResource("4_t275y")]
+position = Vector2(1862.0001, 4)
+scale = Vector2(3, 6.5)
+
+[node name="Spike22" parent="SceneObjects/Hazards/Spikes" unique_id=1151102697 instance=ExtResource("4_t275y")]
+position = Vector2(787, 292.00003)
+scale = Vector2(3, 6.5)
+
+[node name="Spike23" parent="SceneObjects/Hazards/Spikes" unique_id=1503875883 instance=ExtResource("4_t275y")]
+position = Vector2(834.00006, 292)
+scale = Vector2(3, 6.5)
+
+[node name="Spike24" parent="SceneObjects/Hazards/Spikes" unique_id=1731701922 instance=ExtResource("4_t275y")]
+position = Vector2(881, 292.00003)
+scale = Vector2(3, 6.5)
+
+[node name="Spike25" parent="SceneObjects/Hazards/Spikes" unique_id=57276876 instance=ExtResource("4_t275y")]
+position = Vector2(928.00006, 292.00003)
+scale = Vector2(3, 6.5)
+
+[node name="Spike26" parent="SceneObjects/Hazards/Spikes" unique_id=214609174 instance=ExtResource("4_t275y")]
+position = Vector2(975, 292)
+scale = Vector2(3, 6.5)
+
+[node name="Spike27" parent="SceneObjects/Hazards/Spikes" unique_id=586848407 instance=ExtResource("4_t275y")]
+position = Vector2(1073, 292)
+scale = Vector2(3, 6.5)
+
+[node name="Spike28" parent="SceneObjects/Hazards/Spikes" unique_id=335729441 instance=ExtResource("4_t275y")]
+position = Vector2(1120, 292.00003)
+scale = Vector2(3, 6.5)
+
+[node name="Spike29" parent="SceneObjects/Hazards/Spikes" unique_id=1067991930 instance=ExtResource("4_t275y")]
+position = Vector2(1167, 292)
+scale = Vector2(3, 6.5)
+
+[node name="Spike30" parent="SceneObjects/Hazards/Spikes" unique_id=1305969440 instance=ExtResource("4_t275y")]
+position = Vector2(1214, 292.00003)
+scale = Vector2(3, 6.5)
+
+[node name="Spike31" parent="SceneObjects/Hazards/Spikes" unique_id=611501091 instance=ExtResource("4_t275y")]
+position = Vector2(1261, 292.00003)
+scale = Vector2(3, 6.5)
+
+[node name="Spike4" parent="SceneObjects/Hazards/Spikes" unique_id=1052456619 instance=ExtResource("4_t275y")]
+position = Vector2(1740, 173)
+rotation = -3.1415927
+scale = Vector2(5, 12)
+
+[node name="Spike5" parent="SceneObjects/Hazards/Spikes" unique_id=145382388 instance=ExtResource("4_t275y")]
+position = Vector2(1817.9999, 173)
+rotation = -3.1415927
+scale = Vector2(5, 12)
+
+[node name="Spike6" parent="SceneObjects/Hazards/Spikes" unique_id=2134395102 instance=ExtResource("4_t275y")]
+position = Vector2(1894.9999, 173)
+rotation = -3.1415927
+scale = Vector2(5, 12)
+
+[node name="Spike7" parent="SceneObjects/Hazards/Spikes" unique_id=798794293 instance=ExtResource("4_t275y")]
+position = Vector2(1973.9999, 173)
+rotation = -3.1415927
+scale = Vector2(5, 12)
+
+[node name="FallArea" type="Area2D" parent="SceneObjects/Hazards" unique_id=388766622]
+position = Vector2(991, 811)
+script = ExtResource("10_hadiw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneObjects/Hazards/FallArea" unique_id=1841657250]
+position = Vector2(-95.5, -35.5)
+shape = SubResource("WorldBoundaryShape2D_72x3h")
+
+[node name="Mobs" type="Node" parent="SceneObjects" unique_id=1739945273]
+
+[node name="Pigs" type="Node" parent="SceneObjects/Mobs" unique_id=2138603666]
+
+[node name="pig" parent="SceneObjects/Mobs/Pigs" unique_id=369298452 instance=ExtResource("7_f7rt6")]
+position = Vector2(933, -265)
+scale = Vector2(0.25, 0.25)
+
+[node name="Timer" type="Timer" parent="SceneObjects/Mobs/Pigs/pig" unique_id=1946536626]
+wait_time = 2.5
+autostart = true
+
+[node name="pig2" parent="SceneObjects/Mobs/Pigs" unique_id=2146667634 instance=ExtResource("7_f7rt6")]
+position = Vector2(1519, -265)
+scale = Vector2(0.25, 0.25)
+
+[node name="Timer" type="Timer" parent="SceneObjects/Mobs/Pigs/pig2" unique_id=121556074]
+wait_time = 1.5
+autostart = true
+
 [node name="GameManager" type="Node" parent="." unique_id=56737047]
 unique_name_in_owner = true
 script = ExtResource("6_frjko")
@@ -343,184 +523,8 @@ layout_mode = 2
 texture = ExtResource("7_72x3h")
 expand_mode = 2
 
-[node name="Pigs" type="Node" parent="." unique_id=2005627688]
+[node name="PausePanel" parent="UI" unique_id=1553865906 instance=ExtResource("14_522sc")]
 
-[node name="pig" parent="Pigs" unique_id=369298452 instance=ExtResource("7_f7rt6")]
-position = Vector2(933, -265)
-scale = Vector2(0.25, 0.25)
-
-[node name="Timer" type="Timer" parent="Pigs/pig" unique_id=309283125]
-wait_time = 2.5
-autostart = true
-
-[node name="pig2" parent="Pigs" unique_id=1582783149 instance=ExtResource("7_f7rt6")]
-position = Vector2(1519, -265)
-scale = Vector2(0.25, 0.25)
-
-[node name="Timer" type="Timer" parent="Pigs/pig2" unique_id=916660674]
-wait_time = 1.5
-autostart = true
-
-[node name="SwingingSpikeBall" parent="." unique_id=1312668354 instance=ExtResource("12_wb0vq")]
-position = Vector2(336, -479)
-scale = Vector2(3.5, 3.5)
-
-[node name="Spikes" type="Node" parent="." unique_id=30102724]
-
-[node name="Spike" parent="Spikes" unique_id=1564171287 instance=ExtResource("4_t275y")]
-position = Vector2(1321, 264)
-rotation = 1.5707964
-scale = Vector2(3, 7)
-
-[node name="Spike2" parent="Spikes" unique_id=1006050147 instance=ExtResource("4_t275y")]
-position = Vector2(1321, 311)
-rotation = 1.5707964
-scale = Vector2(3, 7)
-
-[node name="Spike3" parent="Spikes" unique_id=59441697 instance=ExtResource("4_t275y")]
-position = Vector2(499, 530)
-rotation = -1.5707964
-scale = Vector2(3, 12)
-
-[node name="Spike8" parent="Spikes" unique_id=1762866959 instance=ExtResource("4_t275y")]
-position = Vector2(1444, 127.000015)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike9" parent="Spikes" unique_id=1382788836 instance=ExtResource("4_t275y")]
-position = Vector2(1444, 80.00001)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike10" parent="Spikes" unique_id=1361262480 instance=ExtResource("4_t275y")]
-position = Vector2(1444, 33)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike11" parent="Spikes" unique_id=1649644390 instance=ExtResource("4_t275y")]
-position = Vector2(1444, -14.000002)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike12" parent="Spikes" unique_id=463790477 instance=ExtResource("4_t275y")]
-position = Vector2(1684, 223)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike13" parent="Spikes" unique_id=68496154 instance=ExtResource("4_t275y")]
-position = Vector2(1684.0001, 176)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike14" parent="Spikes" unique_id=1588474655 instance=ExtResource("4_t275y")]
-position = Vector2(1684.0001, 129)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike15" parent="Spikes" unique_id=1506152112 instance=ExtResource("4_t275y")]
-position = Vector2(1684.0001, 81.999985)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike16" parent="Spikes" unique_id=1430988731 instance=ExtResource("4_t275y")]
-position = Vector2(1684, 270)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike17" parent="Spikes" unique_id=2044065310 instance=ExtResource("4_t275y")]
-position = Vector2(1684.0001, 317)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike18" parent="Spikes" unique_id=759166750 instance=ExtResource("4_t275y")]
-position = Vector2(1684.0001, 364.00003)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike19" parent="Spikes" unique_id=1417549716 instance=ExtResource("4_t275y")]
-position = Vector2(1444, 174)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike20" parent="Spikes" unique_id=486984151 instance=ExtResource("4_t275y")]
-position = Vector2(1444, 174)
-rotation = -1.5707964
-scale = Vector2(3, 6.5)
-
-[node name="Spike21" parent="Spikes" unique_id=1065221286 instance=ExtResource("4_t275y")]
-position = Vector2(1862.0001, 4)
-scale = Vector2(3, 6.5)
-
-[node name="Spike22" parent="Spikes" unique_id=358803819 instance=ExtResource("4_t275y")]
-position = Vector2(787, 292.00003)
-scale = Vector2(3, 6.5)
-
-[node name="Spike23" parent="Spikes" unique_id=1197256405 instance=ExtResource("4_t275y")]
-position = Vector2(834.00006, 292)
-scale = Vector2(3, 6.5)
-
-[node name="Spike24" parent="Spikes" unique_id=285767938 instance=ExtResource("4_t275y")]
-position = Vector2(881, 292.00003)
-scale = Vector2(3, 6.5)
-
-[node name="Spike25" parent="Spikes" unique_id=134844921 instance=ExtResource("4_t275y")]
-position = Vector2(928.00006, 292.00003)
-scale = Vector2(3, 6.5)
-
-[node name="Spike26" parent="Spikes" unique_id=628474214 instance=ExtResource("4_t275y")]
-position = Vector2(975, 292)
-scale = Vector2(3, 6.5)
-
-[node name="Spike27" parent="Spikes" unique_id=1983278368 instance=ExtResource("4_t275y")]
-position = Vector2(1073, 292)
-scale = Vector2(3, 6.5)
-
-[node name="Spike28" parent="Spikes" unique_id=166489897 instance=ExtResource("4_t275y")]
-position = Vector2(1120, 292.00003)
-scale = Vector2(3, 6.5)
-
-[node name="Spike29" parent="Spikes" unique_id=341200167 instance=ExtResource("4_t275y")]
-position = Vector2(1167, 292)
-scale = Vector2(3, 6.5)
-
-[node name="Spike30" parent="Spikes" unique_id=1232091915 instance=ExtResource("4_t275y")]
-position = Vector2(1214, 292.00003)
-scale = Vector2(3, 6.5)
-
-[node name="Spike31" parent="Spikes" unique_id=1575679346 instance=ExtResource("4_t275y")]
-position = Vector2(1261, 292.00003)
-scale = Vector2(3, 6.5)
-
-[node name="Spike4" parent="Spikes" unique_id=258011198 instance=ExtResource("4_t275y")]
-position = Vector2(1740, 173)
-rotation = -3.1415927
-scale = Vector2(5, 12)
-
-[node name="Spike5" parent="Spikes" unique_id=319954589 instance=ExtResource("4_t275y")]
-position = Vector2(1817.9999, 173)
-rotation = -3.1415927
-scale = Vector2(5, 12)
-
-[node name="Spike6" parent="Spikes" unique_id=1634107502 instance=ExtResource("4_t275y")]
-position = Vector2(1894.9999, 173)
-rotation = -3.1415927
-scale = Vector2(5, 12)
-
-[node name="Spike7" parent="Spikes" unique_id=1049330370 instance=ExtResource("4_t275y")]
-position = Vector2(1973.9999, 173)
-rotation = -3.1415927
-scale = Vector2(5, 12)
-
-[node name="FallArea" type="Area2D" parent="." unique_id=1511325472]
-position = Vector2(991, 811)
-script = ExtResource("10_hadiw")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="FallArea" unique_id=681639304]
-position = Vector2(-95.5, -35.5)
-shape = SubResource("WorldBoundaryShape2D_72x3h")
-
-[node name="PausePanel" parent="." unique_id=1553865906 instance=ExtResource("14_522sc")]
-
-[connection signal="timeout" from="Pigs/pig/Timer" to="Pigs/pig" method="_on_timer_timeout"]
-[connection signal="timeout" from="Pigs/pig2/Timer" to="Pigs/pig2" method="_on_timer_timeout"]
-[connection signal="body_entered" from="FallArea" to="FallArea" method="_on_body_entered"]
+[connection signal="body_entered" from="SceneObjects/Hazards/FallArea" to="SceneObjects/Hazards/FallArea" method="_on_body_entered"]
+[connection signal="timeout" from="SceneObjects/Mobs/Pigs/pig/Timer" to="SceneObjects/Mobs/Pigs/pig" method="_on_timer_timeout"]
+[connection signal="timeout" from="SceneObjects/Mobs/Pigs/pig2/Timer" to="SceneObjects/Mobs/Pigs/pig2" method="_on_timer_timeout"]

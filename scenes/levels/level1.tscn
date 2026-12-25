@@ -196,6 +196,13 @@ offset_bottom = 630.0
 texture = ExtResource("1_lquwl")
 stretch_mode = 1
 
+[node name="TileMapLayer" type="TileMapLayer" parent="SceneObjects" unique_id=1812755121]
+texture_filter = 1
+use_parent_material = true
+scale = Vector2(3, 3)
+tile_map_data = PackedByteArray("AAAAAA0AAAAHAAgAAAABAA0AAAAHAAgAAAACAA0AAAAHAAgAAAADAA0AAAAHAAgAAAAEAA0AAAAHAAgAAAAFAA0AAAAHAAgAAAALAA0AAAAHAAgAAAAMAA0AAAAHAAgAAAANAA0AAAAHAAgAAAAOAA0AAAAHAAgAAAAPAA0AAAAHAAgAAAAQAA0AAAAHAAgAAAARAA0AAAAHAAgAAAASAA0AAAAHAAgAAAATAA0AAAAHAAgAAAAUAA0AAAAHAAgAAAAVAA0AAAAHAAgAAAAWAA0AAAAHAAgAAAAXAA0AAAAHAAgAAAAIAAYAAAAGAAgAAAAJAAYAAAAIAAgAAAANAAYAAAAGAAgAAAAOAAYAAAAHAAgAAAAPAAYAAAAIAAgAAAANAAcAAAAGAAoAAAAOAAcAAAAHAAoAAAAPAAcAAAAIAAoAAAAKAAYAAAASAAEAAAALAAYAAAASAAEAAAAMAAYAAAASAAEAAAAXAAkAAAAIAAgAAAAWAAkAAAAHAAgAAAAVAAkAAAAHAAgAAAAUAAkAAAAGAAgAAAASAAsAAAAIAAgAAAARAAsAAAAHAAgAAAAQAAsAAAAGAAgAAAANAAsAAAAIAAgAAAAMAAsAAAAHAAgAAAALAAsAAAAGAAgAAAAJAAwAAAAIAAgAAAAIAAwAAAAHAAgAAAAHAAwAAAAGAAgAAAAHAA0AAAAGAAkAAAAIAA0AAAAHAAkAAAAJAA0AAAAIAAkAAAAUAAoAAAAGAAkAAAAVAAoAAAAHAAkAAAAWAAoAAAAHAAkAAAAXAAoAAAAHAAkAAAAXAAsAAAAGAAgAAAAWAAsAAAAHAAkAAAAVAAsAAAAHAAkAAAAUAAsAAAAGAAkAAAAUAAwAAAAGAAoAAAAVAAwAAAAHAAoAAAAWAAwAAAAHAAoAAAAXAAwAAAAHAAoAAAASAAwAAAAIAAoAAAARAAwAAAAHAAoAAAAQAAwAAAAGAAoAAAANAAwAAAAIAAoAAAAMAAwAAAAHAAoAAAALAAwAAAAGAAoAAAD//w0AAAAJAAkAAAD//wwAAAAAAAoAAAD//wsAAAAAAAkAAAD//woAAAAAAAkAAAD//wkAAAAAAAkAAAD//wgAAAAAAAkAAAD//wcAAAAAAAkAAAD//wYAAAAAAAkAAAD//wUAAAAAAAkAAAD//wQAAAAAAAkAAAD//wMAAAAAAAkAAAD//wIAAAAAAAkAAAD//wEAAAAAAAkAAAD//wAAAAAAAAkAAAD/////AAAAAAgAAAAAAP//AAABAAgAAAABAP//AAABAAgAAAACAP//AAABAAgAAAADAP//AAABAAgAAAAEAP//AAABAAgAAAAFAP//AAABAAgAAAAGAP//AAABAAgAAAAHAP//AAABAAgAAAAIAP//AAABAAgAAAAJAP//AAABAAgAAAAKAP//AAABAAgAAAALAP//AAABAAgAAAAMAP//AAABAAgAAAANAP//AAABAAgAAAAOAP//AAABAAgAAAAPAP//AAABAAgAAAAQAP//AAABAAgAAAARAP//AAABAAgAAAASAP//AAABAAgAAAATAP//AAABAAgAAAAUAP//AAABAAgAAAAVAP//AAABAAgAAAAWAP//AAABAAgAAAAXAP//AAABAAgAAAAOAAsAAAASAAEAAAAPAAsAAAASAAEAAAABAAcAAAAHAAkAAAABAAgAAAAHAAkAAAABAAkAAAAHAAkAAAABAAoAAAAHAAkAAAABAAsAAAAHAAkAAAABAAwAAAAHAAoAAAACAAcAAAAIAAkAAAACAAkAAAAHAAkAAAACAAoAAAAIAAkAAAACAAsAAAAIAAkAAAACAAwAAAAIAAoAAAAIAAcAAAAGAAoAAAAJAAcAAAAIAAoAAAABAAYAAAAHAAgAAAACAAYAAAAIAAgAAAASAAQAAAARAAEAAAAGAA0AAAAIAAgAAAAAAAYAAAAGAAgAAAAAAAcAAAAGAAkAAAAAAAgAAAAGAAkAAAAAAAkAAAAGAAkAAAAAAAoAAAAGAAkAAAAAAAsAAAAGAAkAAAAAAAwAAAAGAAoAAAAKAAMAAAARAAEAAAALAAMAAAASAAEAAAAMAAMAAAATAAEAAAAGAAMAAAATAAEAAAAFAAMAAAARAAEAAAAQAAgAAAARAAEAAAARAAgAAAATAAEAAAATAAQAAAATAAEAAAADAAkAAAAHAAoAAAAEAAkAAAAIAAoAAAACAAgAAAAHAAkAAAADAAgAAAAHAAgAAAAEAAgAAAAIAAgAAAAKAA0AAAAGAAgAAAAYAA0AAAAHAAgAAAAZAA0AAAAHAAgAAAAaAA0AAAAHAAgAAAAbAA0AAAAHAAgAAAAcAA0AAAAHAAgAAAAdAA0AAAAHAAgAAAAeAA0AAAAHAAgAAAAfAA0AAAAHAAgAAAAgAA0AAAAHAAgAAAAhAA0AAAAHAAgAAAAiAA0AAAAHAAgAAAAjAA0AAAAHAAgAAAAkAA0AAAAHAAgAAAAlAA0AAAAHAAgAAAAmAA0AAAAHAAgAAAAnAA0AAAAHAAgAAAAoAA0AAAAHAAgAAAApAA0AAAAHAAgAAAAqAA0AAAAHAAgAAAArAA0AAAAHAAgAAAAsAA0AAAAHAAgAAAAtAA0AAAAKAAkAAAAtAAwAAAACAAoAAAAtAAsAAAACAAkAAAAtAAoAAAACAAkAAAAtAAkAAAACAAkAAAAtAAgAAAACAAkAAAAtAAcAAAACAAkAAAAtAAYAAAACAAkAAAAtAAUAAAACAAkAAAAtAAQAAAACAAkAAAAtAAMAAAACAAkAAAAtAAIAAAACAAkAAAAtAAEAAAACAAkAAAAtAAAAAAACAAkAAAAtAP//AAACAAgAAAAsAP//AAABAAgAAAArAP//AAABAAgAAAAqAP//AAABAAgAAAApAP//AAABAAgAAAAoAP//AAABAAgAAAAnAP//AAABAAgAAAAmAP//AAABAAgAAAAlAP//AAABAAgAAAAkAP//AAABAAgAAAAjAP//AAABAAgAAAAiAP//AAABAAgAAAAhAP//AAABAAgAAAAgAP//AAABAAgAAAAfAP//AAABAAgAAAAeAP//AAABAAgAAAAdAP//AAABAAgAAAAcAP//AAABAAgAAAAbAP//AAABAAgAAAAaAP//AAABAAgAAAAZAP//AAABAAgAAAAYAP//AAABAAgAAAAYAAgAAAAGAAgAAAAZAAgAAAAHAAgAAAAaAAgAAAAIAAgAAAAbAAkAAAAIAAgAAAAYAAkAAAAGAAkAAAAaAAkAAAAIAAkAAAAZAAkAAAAHAAkAAAAYAAoAAAAHAAkAAAAZAAoAAAAHAAkAAAAaAAoAAAAHAAkAAAAaAAsAAAAHAAkAAAAZAAsAAAAHAAkAAAAYAAsAAAAIAAgAAAAYAAwAAAAHAAoAAAAZAAwAAAAHAAoAAAAaAAwAAAAHAAoAAAAbAAoAAAAIAAkAAAAbAAsAAAAIAAkAAAAbAAwAAAAIAAoAAAAWAAIAAAAGAAgAAAAXAAIAAAAIAAgAAAAWAAMAAAAGAAoAAAAXAAMAAAAIAAoAAAAYAAMAAAATAAEAAAAcAAUAAAARAAEAAAAfAAUAAAATAAEAAAAdAAUAAAASAAEAAAAeAAUAAAASAAEAAAAhAAMAAAARAAEAAAAiAAMAAAATAAEAAAAdAAwAAAAGAAoAAAAeAAwAAAAIAAoAAAAdAAsAAAAGAAgAAAAeAAsAAAAIAAgAAAAgAAwAAAAGAAgAAAAhAAwAAAAIAAgAAAAjAAwAAAAGAAoAAAAkAAwAAAAHAAoAAAAlAAwAAAAIAAoAAAAjAAsAAAAGAAkAAAAkAAsAAAAHAAkAAAAlAAsAAAAIAAkAAAAjAAoAAAAGAAgAAAAkAAoAAAAHAAgAAAAlAAoAAAAIAAgAAAAlAAkAAAAIAAgAAAAkAAkAAAAGAAgAAAAoAAwAAAAGAAoAAAAoAAsAAAAGAAgAAAApAAsAAAAIAAgAAAApAAwAAAAHAAoAAAAqAAwAAAAHAAoAAAArAAwAAAAHAAoAAAAsAAwAAAAIAAoAAAAqAAsAAAAHAAkAAAArAAsAAAAHAAkAAAAsAAsAAAAIAAkAAAAsAAoAAAAIAAkAAAAsAAkAAAAIAAkAAAArAAkAAAAHAAkAAAArAAoAAAAHAAkAAAAqAAoAAAAHAAkAAAApAAoAAAAGAAkAAAApAAkAAAAGAAkAAAApAAgAAAAGAAkAAAApAAcAAAAGAAkAAAApAAYAAAAHAAkAAAApAAUAAAAHAAgAAAAqAAUAAAAIAAgAAAAqAAQAAAAGAAgAAAArAAQAAAAHAAgAAAAsAAQAAAAIAAgAAAAsAAUAAAAIAAkAAAAsAAYAAAAIAAkAAAAsAAcAAAAIAAkAAAAsAAgAAAAIAAkAAAArAAUAAAAHAAkAAAArAAYAAAAHAAkAAAArAAcAAAAHAAkAAAAqAAYAAAAHAAkAAAAqAAcAAAAHAAkAAAAqAAgAAAAHAAkAAAArAAgAAAAHAAkAAAAqAAkAAAAHAAkAAAAoAAYAAAAHAAoAAAAnAAYAAAAGAAoAAAArAAMAAAAGAAgAAAAsAAMAAAAIAAgAAAAoAAUAAAAHAAgAAAAnAAUAAAAGAAgAAAAiAAYAAAARAAEAAAAjAAYAAAATAAEAAAA=")
+tile_set = SubResource("TileSet_lquwl")
+
 [node name="Player" parent="SceneObjects" unique_id=1125261540 node_paths=PackedStringArray("hearts") instance=ExtResource("3_lquwl")]
 position = Vector2(194, 508)
 hearts = [NodePath("../../UI/Hearts/HBoxContainer/Heart1"), NodePath("../../UI/Hearts/HBoxContainer/Heart2"), NodePath("../../UI/Hearts/HBoxContainer/Heart3")]
@@ -207,108 +214,130 @@ process_callback = 0
 position_smoothing_enabled = true
 position_smoothing_speed = 7.0
 
-[node name="CollectiblesGroup" type="Node" parent="SceneObjects" unique_id=276912684]
+[node name="Collectibles" type="Node" parent="SceneObjects" unique_id=276912684]
 
-[node name="Collectible" parent="SceneObjects/CollectiblesGroup" unique_id=631510271 instance=ExtResource("6_7mycd")]
+[node name="Collectible" parent="SceneObjects/Collectibles" unique_id=631510271 instance=ExtResource("6_7mycd")]
 position = Vector2(262, 481)
 
-[node name="Collectible2" parent="SceneObjects/CollectiblesGroup" unique_id=1384329646 instance=ExtResource("6_7mycd")]
+[node name="Collectible2" parent="SceneObjects/Collectibles" unique_id=1384329646 instance=ExtResource("6_7mycd")]
 position = Vector2(328, 481)
 
-[node name="Collectible3" parent="SceneObjects/CollectiblesGroup" unique_id=355836238 instance=ExtResource("6_7mycd")]
+[node name="Collectible3" parent="SceneObjects/Collectibles" unique_id=355836238 instance=ExtResource("6_7mycd")]
 position = Vector2(447, 437)
 
-[node name="Collectible4" parent="SceneObjects/CollectiblesGroup" unique_id=888231261 instance=ExtResource("6_7mycd")]
+[node name="Collectible4" parent="SceneObjects/Collectibles" unique_id=888231261 instance=ExtResource("6_7mycd")]
 position = Vector2(533, 435)
 
-[node name="Collectible5" parent="SceneObjects/CollectiblesGroup" unique_id=784571307 instance=ExtResource("6_7mycd")]
+[node name="Collectible5" parent="SceneObjects/Collectibles" unique_id=784571307 instance=ExtResource("6_7mycd")]
 position = Vector2(696, 434)
 
-[node name="Collectible6" parent="SceneObjects/CollectiblesGroup" unique_id=782581441 instance=ExtResource("6_7mycd")]
+[node name="Collectible6" parent="SceneObjects/Collectibles" unique_id=782581441 instance=ExtResource("6_7mycd")]
 position = Vector2(771, 435)
 
-[node name="Collectible7" parent="SceneObjects/CollectiblesGroup" unique_id=119468604 instance=ExtResource("6_7mycd")]
+[node name="Collectible7" parent="SceneObjects/Collectibles" unique_id=119468604 instance=ExtResource("6_7mycd")]
 position = Vector2(627, 196)
 
-[node name="Collectible8" parent="SceneObjects/CollectiblesGroup" unique_id=1091390379 instance=ExtResource("6_7mycd")]
+[node name="Collectible8" parent="SceneObjects/Collectibles" unique_id=1091390379 instance=ExtResource("6_7mycd")]
 position = Vector2(548, 195)
 
-[node name="Collectible9" parent="SceneObjects/CollectiblesGroup" unique_id=974244923 instance=ExtResource("6_7mycd")]
+[node name="Collectible9" parent="SceneObjects/Collectibles" unique_id=974244923 instance=ExtResource("6_7mycd")]
 position = Vector2(345, 194)
 
-[node name="Collectible10" parent="SceneObjects/CollectiblesGroup" unique_id=1742247743 instance=ExtResource("6_7mycd")]
+[node name="Collectible10" parent="SceneObjects/Collectibles" unique_id=1742247743 instance=ExtResource("6_7mycd")]
 position = Vector2(299, 195)
 
-[node name="Collectible11" parent="SceneObjects/CollectiblesGroup" unique_id=2035632860 instance=ExtResource("6_7mycd")]
+[node name="Collectible11" parent="SceneObjects/Collectibles" unique_id=2035632860 instance=ExtResource("6_7mycd")]
 position = Vector2(2, 192)
 
-[node name="Collectible12" parent="SceneObjects/CollectiblesGroup" unique_id=632035567 instance=ExtResource("6_7mycd")]
+[node name="Collectible12" parent="SceneObjects/Collectibles" unique_id=632035567 instance=ExtResource("6_7mycd")]
 position = Vector2(58, 292)
 
-[node name="Collectible13" parent="SceneObjects/CollectiblesGroup" unique_id=284898094 instance=ExtResource("6_7mycd")]
+[node name="Collectible13" parent="SceneObjects/Collectibles" unique_id=284898094 instance=ExtResource("6_7mycd")]
 position = Vector2(107, 291)
 
-[node name="Collectible14" parent="SceneObjects/CollectiblesGroup" unique_id=1781346210 instance=ExtResource("6_7mycd")]
+[node name="Collectible14" parent="SceneObjects/Collectibles" unique_id=1781346210 instance=ExtResource("6_7mycd")]
 position = Vector2(-74, 193)
 
-[node name="Collectible15" parent="SceneObjects/CollectiblesGroup" unique_id=380864626 instance=ExtResource("6_7mycd")]
+[node name="Collectible15" parent="SceneObjects/Collectibles" unique_id=380864626 instance=ExtResource("6_7mycd")]
 position = Vector2(1087, 286)
 
-[node name="Collectible16" parent="SceneObjects/CollectiblesGroup" unique_id=312894795 instance=ExtResource("6_7mycd")]
+[node name="Collectible16" parent="SceneObjects/Collectibles" unique_id=312894795 instance=ExtResource("6_7mycd")]
 position = Vector2(1150, 287)
 
-[node name="Collectible17" parent="SceneObjects/CollectiblesGroup" unique_id=805996907 instance=ExtResource("6_7mycd")]
+[node name="Collectible17" parent="SceneObjects/Collectibles" unique_id=805996907 instance=ExtResource("6_7mycd")]
 position = Vector2(1833, 430)
 
-[node name="Collectible18" parent="SceneObjects/CollectiblesGroup" unique_id=1981912213 instance=ExtResource("6_7mycd")]
+[node name="Collectible18" parent="SceneObjects/Collectibles" unique_id=1981912213 instance=ExtResource("6_7mycd")]
 position = Vector2(1454, 480)
 
-[node name="Collectible19" parent="SceneObjects/CollectiblesGroup" unique_id=1830235126 instance=ExtResource("6_7mycd")]
+[node name="Collectible19" parent="SceneObjects/Collectibles" unique_id=1830235126 instance=ExtResource("6_7mycd")]
 position = Vector2(1504, 47)
 
-[node name="Collectible22" parent="SceneObjects/CollectiblesGroup" unique_id=1400037809 instance=ExtResource("6_7mycd")]
+[node name="Collectible22" parent="SceneObjects/Collectibles" unique_id=1400037809 instance=ExtResource("6_7mycd")]
 position = Vector2(1924, 96)
 
-[node name="Collectible23" parent="SceneObjects/CollectiblesGroup" unique_id=962349330 instance=ExtResource("6_7mycd")]
+[node name="Collectible23" parent="SceneObjects/Collectibles" unique_id=962349330 instance=ExtResource("6_7mycd")]
 position = Vector2(1878, 146)
 
-[node name="Collectible24" parent="SceneObjects/CollectiblesGroup" unique_id=432724707 instance=ExtResource("6_7mycd")]
+[node name="Collectible24" parent="SceneObjects/Collectibles" unique_id=432724707 instance=ExtResource("6_7mycd")]
 position = Vector2(1832, 147)
 
-[node name="Collectible25" parent="SceneObjects/CollectiblesGroup" unique_id=1632349620 instance=ExtResource("6_7mycd")]
+[node name="Collectible25" parent="SceneObjects/Collectibles" unique_id=1632349620 instance=ExtResource("6_7mycd")]
 position = Vector2(1785, 149)
 
-[node name="Collectible26" parent="SceneObjects/CollectiblesGroup" unique_id=1973480293 instance=ExtResource("6_7mycd")]
+[node name="Collectible26" parent="SceneObjects/Collectibles" unique_id=1973480293 instance=ExtResource("6_7mycd")]
 position = Vector2(1502, 480)
 
-[node name="Collectible27" parent="SceneObjects/CollectiblesGroup" unique_id=2032964591 instance=ExtResource("6_7mycd")]
+[node name="Collectible27" parent="SceneObjects/Collectibles" unique_id=2032964591 instance=ExtResource("6_7mycd")]
 position = Vector2(1217, 338)
 
-[node name="Collectible28" parent="SceneObjects/CollectiblesGroup" unique_id=619059307 instance=ExtResource("6_7mycd")]
+[node name="Collectible28" parent="SceneObjects/Collectibles" unique_id=619059307 instance=ExtResource("6_7mycd")]
 position = Vector2(967, 0)
 
-[node name="Collectible29" parent="SceneObjects/CollectiblesGroup" unique_id=1458764113 instance=ExtResource("6_7mycd")]
+[node name="Collectible29" parent="SceneObjects/Collectibles" unique_id=1458764113 instance=ExtResource("6_7mycd")]
 position = Vector2(1027, -2)
 
-[node name="Collectible30" parent="SceneObjects/CollectiblesGroup" unique_id=1877432806 instance=ExtResource("6_7mycd")]
+[node name="Collectible30" parent="SceneObjects/Collectibles" unique_id=1877432806 instance=ExtResource("6_7mycd")]
 position = Vector2(1551, 48)
 
-[node name="Collectible31" parent="SceneObjects/CollectiblesGroup" unique_id=492424180 instance=ExtResource("6_7mycd")]
+[node name="Collectible31" parent="SceneObjects/Collectibles" unique_id=492424180 instance=ExtResource("6_7mycd")]
 position = Vector2(1744, 531)
 
-[node name="Collectible32" parent="SceneObjects/CollectiblesGroup" unique_id=1722447842 instance=ExtResource("6_7mycd")]
+[node name="Collectible32" parent="SceneObjects/Collectibles" unique_id=1722447842 instance=ExtResource("6_7mycd")]
 position = Vector2(1789, 531)
 
 [node name="Finish" parent="SceneObjects" unique_id=652122217 instance=ExtResource("8_5vw27")]
 position = Vector2(2119, 130)
 target_level = ExtResource("8_conm7")
 
-[node name="TileMapLayer" type="TileMapLayer" parent="SceneObjects" unique_id=1812755121]
-texture_filter = 1
-use_parent_material = true
-scale = Vector2(3, 3)
-tile_map_data = PackedByteArray("AAAAAA0AAAAHAAgAAAABAA0AAAAHAAgAAAACAA0AAAAHAAgAAAADAA0AAAAHAAgAAAAEAA0AAAAHAAgAAAAFAA0AAAAHAAgAAAALAA0AAAAHAAgAAAAMAA0AAAAHAAgAAAANAA0AAAAHAAgAAAAOAA0AAAAHAAgAAAAPAA0AAAAHAAgAAAAQAA0AAAAHAAgAAAARAA0AAAAHAAgAAAASAA0AAAAHAAgAAAATAA0AAAAHAAgAAAAUAA0AAAAHAAgAAAAVAA0AAAAHAAgAAAAWAA0AAAAHAAgAAAAXAA0AAAAHAAgAAAAIAAYAAAAGAAgAAAAJAAYAAAAIAAgAAAANAAYAAAAGAAgAAAAOAAYAAAAHAAgAAAAPAAYAAAAIAAgAAAANAAcAAAAGAAoAAAAOAAcAAAAHAAoAAAAPAAcAAAAIAAoAAAAKAAYAAAASAAEAAAALAAYAAAASAAEAAAAMAAYAAAASAAEAAAAXAAkAAAAIAAgAAAAWAAkAAAAHAAgAAAAVAAkAAAAHAAgAAAAUAAkAAAAGAAgAAAASAAsAAAAIAAgAAAARAAsAAAAHAAgAAAAQAAsAAAAGAAgAAAANAAsAAAAIAAgAAAAMAAsAAAAHAAgAAAALAAsAAAAGAAgAAAAJAAwAAAAIAAgAAAAIAAwAAAAHAAgAAAAHAAwAAAAGAAgAAAAHAA0AAAAGAAkAAAAIAA0AAAAHAAkAAAAJAA0AAAAIAAkAAAAUAAoAAAAGAAkAAAAVAAoAAAAHAAkAAAAWAAoAAAAHAAkAAAAXAAoAAAAHAAkAAAAXAAsAAAAGAAgAAAAWAAsAAAAHAAkAAAAVAAsAAAAHAAkAAAAUAAsAAAAGAAkAAAAUAAwAAAAGAAoAAAAVAAwAAAAHAAoAAAAWAAwAAAAHAAoAAAAXAAwAAAAHAAoAAAASAAwAAAAIAAoAAAARAAwAAAAHAAoAAAAQAAwAAAAGAAoAAAANAAwAAAAIAAoAAAAMAAwAAAAHAAoAAAALAAwAAAAGAAoAAAD//w0AAAAJAAkAAAD//wwAAAAAAAoAAAD//wsAAAAAAAkAAAD//woAAAAAAAkAAAD//wkAAAAAAAkAAAD//wgAAAAAAAkAAAD//wcAAAAAAAkAAAD//wYAAAAAAAkAAAD//wUAAAAAAAkAAAD//wQAAAAAAAkAAAD//wMAAAAAAAkAAAD//wIAAAAAAAkAAAD//wEAAAAAAAkAAAD//wAAAAAAAAkAAAD/////AAAAAAgAAAAAAP//AAABAAgAAAABAP//AAABAAgAAAACAP//AAABAAgAAAADAP//AAABAAgAAAAEAP//AAABAAgAAAAFAP//AAABAAgAAAAGAP//AAABAAgAAAAHAP//AAABAAgAAAAIAP//AAABAAgAAAAJAP//AAABAAgAAAAKAP//AAABAAgAAAALAP//AAABAAgAAAAMAP//AAABAAgAAAANAP//AAABAAgAAAAOAP//AAABAAgAAAAPAP//AAABAAgAAAAQAP//AAABAAgAAAARAP//AAABAAgAAAASAP//AAABAAgAAAATAP//AAABAAgAAAAUAP//AAABAAgAAAAVAP//AAABAAgAAAAWAP//AAABAAgAAAAXAP//AAABAAgAAAAOAAsAAAASAAEAAAAPAAsAAAASAAEAAAABAAcAAAAHAAkAAAABAAgAAAAHAAkAAAABAAkAAAAHAAkAAAABAAoAAAAHAAkAAAABAAsAAAAHAAkAAAABAAwAAAAHAAoAAAACAAcAAAAIAAkAAAACAAkAAAAHAAkAAAACAAoAAAAIAAkAAAACAAsAAAAIAAkAAAACAAwAAAAIAAoAAAAIAAcAAAAGAAoAAAAJAAcAAAAIAAoAAAABAAYAAAAHAAgAAAACAAYAAAAIAAgAAAASAAQAAAARAAEAAAAGAA0AAAAIAAgAAAAAAAYAAAAGAAgAAAAAAAcAAAAGAAkAAAAAAAgAAAAGAAkAAAAAAAkAAAAGAAkAAAAAAAoAAAAGAAkAAAAAAAsAAAAGAAkAAAAAAAwAAAAGAAoAAAAKAAMAAAARAAEAAAALAAMAAAASAAEAAAAMAAMAAAATAAEAAAAGAAMAAAATAAEAAAAFAAMAAAARAAEAAAAQAAgAAAARAAEAAAARAAgAAAATAAEAAAATAAQAAAATAAEAAAADAAkAAAAHAAoAAAAEAAkAAAAIAAoAAAACAAgAAAAHAAkAAAADAAgAAAAHAAgAAAAEAAgAAAAIAAgAAAAKAA0AAAAGAAgAAAAYAA0AAAAHAAgAAAAZAA0AAAAHAAgAAAAaAA0AAAAHAAgAAAAbAA0AAAAHAAgAAAAcAA0AAAAHAAgAAAAdAA0AAAAHAAgAAAAeAA0AAAAHAAgAAAAfAA0AAAAHAAgAAAAgAA0AAAAHAAgAAAAhAA0AAAAHAAgAAAAiAA0AAAAHAAgAAAAjAA0AAAAHAAgAAAAkAA0AAAAHAAgAAAAlAA0AAAAHAAgAAAAmAA0AAAAHAAgAAAAnAA0AAAAHAAgAAAAoAA0AAAAHAAgAAAApAA0AAAAHAAgAAAAqAA0AAAAHAAgAAAArAA0AAAAHAAgAAAAsAA0AAAAHAAgAAAAtAA0AAAAKAAkAAAAtAAwAAAACAAoAAAAtAAsAAAACAAkAAAAtAAoAAAACAAkAAAAtAAkAAAACAAkAAAAtAAgAAAACAAkAAAAtAAcAAAACAAkAAAAtAAYAAAACAAkAAAAtAAUAAAACAAkAAAAtAAQAAAACAAkAAAAtAAMAAAACAAkAAAAtAAIAAAACAAkAAAAtAAEAAAACAAkAAAAtAAAAAAACAAkAAAAtAP//AAACAAgAAAAsAP//AAABAAgAAAArAP//AAABAAgAAAAqAP//AAABAAgAAAApAP//AAABAAgAAAAoAP//AAABAAgAAAAnAP//AAABAAgAAAAmAP//AAABAAgAAAAlAP//AAABAAgAAAAkAP//AAABAAgAAAAjAP//AAABAAgAAAAiAP//AAABAAgAAAAhAP//AAABAAgAAAAgAP//AAABAAgAAAAfAP//AAABAAgAAAAeAP//AAABAAgAAAAdAP//AAABAAgAAAAcAP//AAABAAgAAAAbAP//AAABAAgAAAAaAP//AAABAAgAAAAZAP//AAABAAgAAAAYAP//AAABAAgAAAAYAAgAAAAGAAgAAAAZAAgAAAAHAAgAAAAaAAgAAAAIAAgAAAAbAAkAAAAIAAgAAAAYAAkAAAAGAAkAAAAaAAkAAAAIAAkAAAAZAAkAAAAHAAkAAAAYAAoAAAAHAAkAAAAZAAoAAAAHAAkAAAAaAAoAAAAHAAkAAAAaAAsAAAAHAAkAAAAZAAsAAAAHAAkAAAAYAAsAAAAIAAgAAAAYAAwAAAAHAAoAAAAZAAwAAAAHAAoAAAAaAAwAAAAHAAoAAAAbAAoAAAAIAAkAAAAbAAsAAAAIAAkAAAAbAAwAAAAIAAoAAAAWAAIAAAAGAAgAAAAXAAIAAAAIAAgAAAAWAAMAAAAGAAoAAAAXAAMAAAAIAAoAAAAYAAMAAAATAAEAAAAcAAUAAAARAAEAAAAfAAUAAAATAAEAAAAdAAUAAAASAAEAAAAeAAUAAAASAAEAAAAhAAMAAAARAAEAAAAiAAMAAAATAAEAAAAdAAwAAAAGAAoAAAAeAAwAAAAIAAoAAAAdAAsAAAAGAAgAAAAeAAsAAAAIAAgAAAAgAAwAAAAGAAgAAAAhAAwAAAAIAAgAAAAjAAwAAAAGAAoAAAAkAAwAAAAHAAoAAAAlAAwAAAAIAAoAAAAjAAsAAAAGAAkAAAAkAAsAAAAHAAkAAAAlAAsAAAAIAAkAAAAjAAoAAAAGAAgAAAAkAAoAAAAHAAgAAAAlAAoAAAAIAAgAAAAlAAkAAAAIAAgAAAAkAAkAAAAGAAgAAAAoAAwAAAAGAAoAAAAoAAsAAAAGAAgAAAApAAsAAAAIAAgAAAApAAwAAAAHAAoAAAAqAAwAAAAHAAoAAAArAAwAAAAHAAoAAAAsAAwAAAAIAAoAAAAqAAsAAAAHAAkAAAArAAsAAAAHAAkAAAAsAAsAAAAIAAkAAAAsAAoAAAAIAAkAAAAsAAkAAAAIAAkAAAArAAkAAAAHAAkAAAArAAoAAAAHAAkAAAAqAAoAAAAHAAkAAAApAAoAAAAGAAkAAAApAAkAAAAGAAkAAAApAAgAAAAGAAkAAAApAAcAAAAGAAkAAAApAAYAAAAHAAkAAAApAAUAAAAHAAgAAAAqAAUAAAAIAAgAAAAqAAQAAAAGAAgAAAArAAQAAAAHAAgAAAAsAAQAAAAIAAgAAAAsAAUAAAAIAAkAAAAsAAYAAAAIAAkAAAAsAAcAAAAIAAkAAAAsAAgAAAAIAAkAAAArAAUAAAAHAAkAAAArAAYAAAAHAAkAAAArAAcAAAAHAAkAAAAqAAYAAAAHAAkAAAAqAAcAAAAHAAkAAAAqAAgAAAAHAAkAAAArAAgAAAAHAAkAAAAqAAkAAAAHAAkAAAAoAAYAAAAHAAoAAAAnAAYAAAAGAAoAAAArAAMAAAAGAAgAAAAsAAMAAAAIAAgAAAAoAAUAAAAHAAgAAAAnAAUAAAAGAAgAAAAiAAYAAAARAAEAAAAjAAYAAAATAAEAAAA=")
-tile_set = SubResource("TileSet_lquwl")
+[node name="Mobs" type="Node" parent="SceneObjects" unique_id=778290331]
+
+[node name="Birds" type="Node" parent="SceneObjects/Mobs" unique_id=1525463758]
+
+[node name="Bird" parent="SceneObjects/Mobs/Birds" unique_id=1068919780 instance=ExtResource("10_nfihu")]
+position = Vector2(728, 204)
+
+[node name="Timer" type="Timer" parent="SceneObjects/Mobs/Birds/Bird" unique_id=169119743]
+wait_time = 3.0
+autostart = true
+
+[node name="Bird2" parent="SceneObjects/Mobs/Birds" unique_id=392384477 instance=ExtResource("10_nfihu")]
+position = Vector2(1679, 439)
+
+[node name="Timer" type="Timer" parent="SceneObjects/Mobs/Birds/Bird2" unique_id=1665437643]
+wait_time = 3.0
+autostart = true
+
+[node name="Ducks" type="Node" parent="SceneObjects/Mobs" unique_id=1499155954]
+
+[node name="Duck" parent="SceneObjects/Mobs/Ducks" unique_id=1482597663 instance=ExtResource("7_d3jkd")]
+position = Vector2(1220, -290)
+
+[node name="Duck2" parent="SceneObjects/Mobs/Ducks" unique_id=1806173122 instance=ExtResource("7_d3jkd")]
+position = Vector2(357, -98)
+
+[node name="Duck3" parent="SceneObjects/Mobs/Ducks" unique_id=2044339152 instance=ExtResource("7_d3jkd")]
+position = Vector2(719, -290)
 
 [node name="GameManager" type="Node" parent="." unique_id=1906361004]
 unique_name_in_owner = true
@@ -370,34 +399,7 @@ layout_mode = 2
 texture = ExtResource("10_d3jkd")
 expand_mode = 2
 
-[node name="Birds" type="Node" parent="." unique_id=1952633194]
+[node name="PausePanel" parent="UI" unique_id=1553865906 instance=ExtResource("12_nfihu")]
 
-[node name="Bird" parent="Birds" unique_id=1068919780 instance=ExtResource("10_nfihu")]
-position = Vector2(728, 204)
-
-[node name="Timer" type="Timer" parent="Birds/Bird" unique_id=1452318460]
-wait_time = 3.0
-autostart = true
-
-[node name="Bird2" parent="Birds" unique_id=2002062186 instance=ExtResource("10_nfihu")]
-position = Vector2(1679, 439)
-
-[node name="Timer" type="Timer" parent="Birds/Bird2" unique_id=758891372]
-wait_time = 3.0
-autostart = true
-
-[node name="Ducks" type="Node" parent="." unique_id=1221487358]
-
-[node name="Duck" parent="Ducks" unique_id=1684398602 instance=ExtResource("7_d3jkd")]
-position = Vector2(1220, -290)
-
-[node name="Duck2" parent="Ducks" unique_id=2000750197 instance=ExtResource("7_d3jkd")]
-position = Vector2(357, -98)
-
-[node name="Duck3" parent="Ducks" unique_id=1554717156 instance=ExtResource("7_d3jkd")]
-position = Vector2(719, -290)
-
-[node name="PausePanel" parent="." unique_id=1553865906 instance=ExtResource("12_nfihu")]
-
-[connection signal="timeout" from="Birds/Bird/Timer" to="Birds/Bird" method="_on_timer_timeout"]
-[connection signal="timeout" from="Birds/Bird2/Timer" to="Birds/Bird2" method="_on_timer_timeout"]
+[connection signal="timeout" from="SceneObjects/Mobs/Birds/Bird/Timer" to="SceneObjects/Mobs/Birds/Bird" method="_on_timer_timeout"]
+[connection signal="timeout" from="SceneObjects/Mobs/Birds/Bird2/Timer" to="SceneObjects/Mobs/Birds/Bird2" method="_on_timer_timeout"]

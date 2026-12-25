@@ -362,6 +362,48 @@ position = Vector2(1050, 532)
 [node name="Collectible33" parent="SceneObjects/Collectibles" unique_id=1439666787 instance=ExtResource("7_hrcei")]
 position = Vector2(1105, 532)
 
+[node name="Mobs" type="Node" parent="SceneObjects" unique_id=463515294]
+
+[node name="Birds" type="Node" parent="SceneObjects/Mobs" unique_id=1434769595]
+
+[node name="Bird" parent="SceneObjects/Mobs/Birds" unique_id=1068919780 instance=ExtResource("13_b4tpv")]
+position = Vector2(821, 151)
+
+[node name="Timer" type="Timer" parent="SceneObjects/Mobs/Birds/Bird" unique_id=112062554]
+wait_time = 5.0
+autostart = true
+
+[node name="Bird2" parent="SceneObjects/Mobs/Birds" unique_id=2068614381 instance=ExtResource("13_b4tpv")]
+position = Vector2(2359, 392)
+
+[node name="Timer" type="Timer" parent="SceneObjects/Mobs/Birds/Bird2" unique_id=1003215887]
+wait_time = 6.300000000000001
+autostart = true
+
+[node name="Ducks" type="Node" parent="SceneObjects/Mobs" unique_id=1039657619]
+
+[node name="Duck" parent="SceneObjects/Mobs/Ducks" unique_id=1482597663 instance=ExtResource("10_bo4dx")]
+position = Vector2(-274, 46)
+
+[node name="Duck2" parent="SceneObjects/Mobs/Ducks" unique_id=1502133511 instance=ExtResource("10_bo4dx")]
+position = Vector2(368, 94)
+
+[node name="Duck3" parent="SceneObjects/Mobs/Ducks" unique_id=628331494 instance=ExtResource("10_bo4dx")]
+position = Vector2(1726, -241)
+
+[node name="Duck4" parent="SceneObjects/Mobs/Ducks" unique_id=1819084869 instance=ExtResource("10_bo4dx")]
+position = Vector2(561, 94)
+
+[node name="Hazards" type="Node" parent="SceneObjects" unique_id=956709860]
+
+[node name="FallArea" type="Area2D" parent="SceneObjects/Hazards" unique_id=1302292512]
+position = Vector2(1306, 761)
+script = ExtResource("11_8g4ke")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SceneObjects/Hazards/FallArea" unique_id=1933825999]
+position = Vector2(-95.5, -35.5)
+shape = SubResource("WorldBoundaryShape2D_bo4dx")
+
 [node name="GameManager" type="Node" parent="." unique_id=108899223]
 unique_name_in_owner = true
 script = ExtResource("8_r8rrl")
@@ -421,46 +463,8 @@ layout_mode = 2
 texture = ExtResource("11_76toy")
 expand_mode = 2
 
-[node name="Birds" type="Node" parent="." unique_id=1758645228]
+[node name="PausePanel" parent="UI" unique_id=1553865906 instance=ExtResource("13_hgky1")]
 
-[node name="Bird" parent="Birds" unique_id=1068919780 instance=ExtResource("13_b4tpv")]
-position = Vector2(821, 151)
-
-[node name="Timer" type="Timer" parent="Birds/Bird" unique_id=760675135]
-wait_time = 5.0
-autostart = true
-
-[node name="Bird2" parent="Birds" unique_id=1431351442 instance=ExtResource("13_b4tpv")]
-position = Vector2(2359, 392)
-
-[node name="Timer" type="Timer" parent="Birds/Bird2" unique_id=259879598]
-wait_time = 6.300000000000001
-autostart = true
-
-[node name="Ducks" type="Node" parent="." unique_id=925483895]
-
-[node name="Duck" parent="Ducks" unique_id=491919604 instance=ExtResource("10_bo4dx")]
-position = Vector2(-274, 46)
-
-[node name="Duck2" parent="Ducks" unique_id=926070492 instance=ExtResource("10_bo4dx")]
-position = Vector2(368, 94)
-
-[node name="Duck3" parent="Ducks" unique_id=23851334 instance=ExtResource("10_bo4dx")]
-position = Vector2(1726, -241)
-
-[node name="Duck4" parent="Ducks" unique_id=952613655 instance=ExtResource("10_bo4dx")]
-position = Vector2(561, 94)
-
-[node name="FallArea" type="Area2D" parent="." unique_id=1845824815]
-position = Vector2(1306, 761)
-script = ExtResource("11_8g4ke")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="FallArea" unique_id=1215929231]
-position = Vector2(-95.5, -35.5)
-shape = SubResource("WorldBoundaryShape2D_bo4dx")
-
-[node name="PausePanel" parent="." unique_id=1553865906 instance=ExtResource("13_hgky1")]
-
-[connection signal="timeout" from="Birds/Bird/Timer" to="Birds/Bird" method="_on_timer_timeout"]
-[connection signal="timeout" from="Birds/Bird2/Timer" to="Birds/Bird2" method="_on_timer_timeout"]
-[connection signal="body_entered" from="FallArea" to="FallArea" method="_on_body_entered"]
+[connection signal="timeout" from="SceneObjects/Mobs/Birds/Bird/Timer" to="SceneObjects/Mobs/Birds/Bird" method="_on_timer_timeout"]
+[connection signal="timeout" from="SceneObjects/Mobs/Birds/Bird2/Timer" to="SceneObjects/Mobs/Birds/Bird2" method="_on_timer_timeout"]
+[connection signal="body_entered" from="SceneObjects/Hazards/FallArea" to="SceneObjects/Hazards/FallArea" method="_on_body_entered"]
